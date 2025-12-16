@@ -3,7 +3,7 @@
 
 This analysis explores website traffic and engagement behavior across multiple acquisition channels and time dimensions.
 Rather than focusing only on traffic volume, the analysis emphasizes engagement quality, user behavior patterns, and channel effectiveness, enabling data-driven decisions for marketing optimization and user experience improvement.
-
+<hr>
 🎯 Key Outcomes & Insights from the Analysis
 1️⃣ Traffic Volume ≠ Engagement Quality
 
@@ -93,7 +93,7 @@ Email traffic shows high variability, suggesting inconsistent user intent.
 
 Insight:
 Channels driving longer engagement time are ideal for conversion-focused content and deeper funnel activities.
-
+<hr>
 📈 Business Value of This Analysis
 
 This analysis enables stakeholders to:
@@ -107,7 +107,7 @@ Optimize marketing spend allocation
 Improve content timing and channel strategy
 
 Enhance user experience and retention
-
+<hr>
 🧰 Tools & Technologies
 
 Python
